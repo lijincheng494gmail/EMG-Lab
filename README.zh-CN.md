@@ -4,7 +4,7 @@
 
 **李锦承 Jincheng Li · 独立工程项目 · 2026 年 11 月 · v1.1**
 
-[English](README.md) · [操作说明](docs/QUICKSTART.md) · [实物图解](docs/HARDWARE_GUIDE.md) · [技术报告](reports/TECHNICAL_REPORT.md)
+[English](README.md) · [在线交互笔记](https://lijincheng494gmail.github.io/EMG-Lab/) · [操作说明](docs/QUICKSTART.md) · [实物图解](docs/HARDWARE_GUIDE.md) · [技术报告](reports/TECHNICAL_REPORT.md)
 
 店家告诉我，这套双通道表面肌电设备得用 Windows。我手头只有一台 MacBook Pro。翻了设备说明，我发现 USB 接收器会通过串口逐帧发出八个数字，文档里也列出了每个数字的含义。这样一来，我就有办法在 Mac 上自己读它了。
 
@@ -24,7 +24,7 @@
 | 启动实时采集软件 | macOS 在项目目录运行 `bash run.command`，Windows 见 [PowerShell 启动步骤](docs/QUICKSTART.md#windows) |
 | 没有设备也先体验 | 启动后点击 **Run synthetic demo** |
 | 回放现成的真实数据 | 在 **Experiments & replay** 导入 `data/raw/` 里的 CSV |
-| 看可交互的学习笔记 | 用浏览器打开 `docs/index.html` |
+| 看可交互的学习笔记 | [在线阅读](https://lijincheng494gmail.github.io/EMG-Lab/)，也可在本地打开 `docs/index.html` |
 | 看五种动作的分析 | [技术报告](reports/TECHNICAL_REPORT.md) |
 | 看接线照片和按钮位置 | [实物图解](docs/HARDWARE_GUIDE.md)、[快速使用](docs/QUICKSTART.md) |
 
