@@ -4,7 +4,7 @@
 
 **Jincheng Li · Independent engineering project · November 2026 · v1.1**
 
-[中文说明](README.zh-CN.md) · [Quick start](docs/QUICKSTART.md) · [Illustrated hardware guide](docs/HARDWARE_GUIDE.md) · [Technical report](reports/TECHNICAL_REPORT.md)
+[中文说明](README.zh-CN.md) · [Interactive notes](https://lijincheng494gmail.github.io/EMG-Lab/) · [Quick start](docs/QUICKSTART.md) · [Illustrated hardware guide](docs/HARDWARE_GUIDE.md) · [Technical report](reports/TECHNICAL_REPORT.md)
 
 The seller told me I needed Windows to use this two-channel surface EMG kit. I had a MacBook Pro. The USB receiver sent eight numbers per frame over a serial port, and the vendor documented what they meant. That gave me a way to read the device on my Mac.
 
@@ -26,7 +26,7 @@ The browser interface and Python service are designed for macOS and Windows. I t
 | Regression demonstration | Fits OLS to two RMS features and evaluates held-out trials or chronological windows | [Synthetic example](examples/synthetic_labeled.csv) |
 | Real recordings | Five original CSV files, 71,287 received frames, with a data dictionary and source hashes | [Data documentation](data/README.md) |
 | Reproducible report | Recreates descriptive tables and figures from the original CSV files | [Technical report](reports/TECHNICAL_REPORT.md), [analysis script](scripts/analyze_recordings.py) |
-| Interactive notes | Six bilingual chapters, 25 modules, self-contained HTML demonstrations | [docs/index.html](docs/index.html) |
+| Interactive notes | Six bilingual chapters, 25 modules, self-contained HTML demonstrations | [Open the notes](https://lijincheng494gmail.github.io/EMG-Lab/) |
 | Engineering record | Architecture, protocol, limitations, test evidence and AI-assisted contribution statement | [Architecture](docs/ARCHITECTURE.md), [verification](TEST_STATUS.md), [contributions](docs/AI_AND_CONTRIBUTIONS.md) |
 
 ## Try the application
@@ -99,7 +99,7 @@ python -m unittest discover -s tests -v
 | Computational EMG Analysis | 7 | What do amplitude features, spectra, correlations and regression measure? |
 | Experimental Studies | 3 | How are experiments designed, checked and interpreted? |
 
-Open `docs/index.html` directly in a browser for the offline notes. The language toggle switches between English and Chinese. Educational animations and simulated signals are identified separately from real recordings. GitHub displays the HTML source by default; enabling GitHub Pages for the `docs/` folder makes the notes interactive online. The local Python acquisition application still runs on the user's computer.
+[Read the six chapters online](https://lijincheng494gmail.github.io/EMG-Lab/) or open `docs/index.html` in a browser for offline use. The language toggle switches between English and Chinese. Educational animations and simulated signals are identified separately from real recordings. The local Python acquisition application still runs on the user's computer.
 
 ## Engineering decisions
 
